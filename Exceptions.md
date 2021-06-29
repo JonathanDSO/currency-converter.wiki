@@ -3,3 +3,14 @@
 
 ![](https://www.jonathanoliveira.com.br/docs/currency-converter/wiki/exceptions/exceptions.jpg)
 
+### ApiError Response
+
+- status
+- timestamp
+- message
+- debugMessage
+- subErrors
+  - object
+  - field
+  - rejectedValue
+  - message
